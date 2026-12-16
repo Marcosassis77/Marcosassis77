@@ -6,6 +6,7 @@
 
 <br>
 
+<a href="https://nexus-dev-site.vercel.app/"><img src="https://img.shields.io/badge/Nexus%20Dev-0D1117?style=for-the-badge&logo=vercel&logoColor=00E5FF"/></a>
 <a href="https://www.linkedin.com/in/marcos-vin%C3%ADcius-3923a019b/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/></a>
 <a href="mailto:marcosvassis12@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=00E5FF"/></a>
 <img src="https://komarev.com/ghpvc/?username=Marcosassis77&label=VISITAS&color=00E5FF&style=for-the-badge"/>
@@ -21,6 +22,7 @@ Sou **Analista Administrativo Sênior** em uma operadora odontológica e estudan
 Meu diferencial é conhecer o negócio por dentro. Trabalho com faturamento, financeiro, cadastro e arquivos regulatórios da ANS (SIB, RPC, TISS), e uso programação para **automatizar processos, organizar dados e criar ferramentas que resolvem problemas do dia a dia**.
 
 - 🎯 Buscando **estágio em desenvolvimento de sistemas ou análise de dados**
+- 💼 Desenvolvo sites e sistemas sob demanda pela [Nexus Dev](https://nexus-dev-site.vercel.app/)
 - 📍 Resende, RJ
 - 🚀 Vários projetos em andamento: sistemas web, painéis de dados e aplicativos desktop
 
@@ -58,10 +60,10 @@ Chatbot com interface web e integração à API do Google Gemini.
 </td>
 <td width="50%" valign="top">
 
-### 📝 Briefing Digital (NEXUS DEV)
-Formulário em etapas para captar projetos de clientes, com assinatura digital e geração de PDF.
+### 🌐 [Nexus Dev](https://nexus-dev-site.vercel.app/)
+Site comercial com catálogo de serviços, montagem de pedido e assistente com IA. Inclui demonstrações como loja virtual responsiva e agenda odontológica, e um briefing digital com assinatura e PDF.
 
-`HTML` `CSS` `JavaScript`
+`HTML` `CSS` `JavaScript` `Vercel` `IA`
 
 </td>
 </tr>
