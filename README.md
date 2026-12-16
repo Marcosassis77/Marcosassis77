@@ -1,241 +1,118 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,50:0d1117,100:00e5ff&text=SYSTEM%20ONLINE&fontSize=50&fontColor=00E5FF&fontAlignY=40&animation=twinkling&desc=Marcos%20Vinícius%20%7C%20Front-End%20Developer%20in%20Progress&descSize=17&descAlignY=63&descColor=FFFFFF"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:0d1117,100:00e5ff&text=Marcos%20Vin%C3%ADcius&fontSize=46&fontColor=00E5FF&fontAlignY=38&animation=twinkling&desc=Desenvolvimento%20de%20Sistemas%20%7C%20Python%20%7C%20Dados%20%7C%20IA&descSize=17&descAlignY=60&descColor=FFFFFF"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=%3E+Estudante+de+ADS+%2B+MBA+em+IA+e+Data+Analysis;%3E+Sistemas+reais+para+problemas+reais;%3E+Python+%7C+Streamlit+%7C+pandas+%7C+SQL;%3E+Neg%C3%B3cio+%2B+Tecnologia"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=%3E+Initializing+developer.exe...;%3E+System+online+%E2%9C%93;%3E+ADS+Student;%3E+Learning+HTML+%7C+CSS+%7C+JavaScript;%3E+Future+Front-End+Developer;%3E+Building+the+future%2C+one+line+at+a+time..."/>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Marcosassis77&label=PROFILE%20VIEWS&color=00E5FF&style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/FOLLOWERS-1-00E5FF?style=for-the-badge&logo=github&labelColor=050505" />
-
-<img src="https://img.shields.io/github/stars/Marcosassis77/Marcosassis77?label=STARS&style=for-the-badge&color=00E5FF&labelColor=050505"/>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## `> SYSTEM STATUS`
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00E5FF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/LEARNING-ACTIVE-00E5FF?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/FOCUS-FRONT--END-00E5FF?style=for-the-badge&labelColor=050505"/>
+<a href="https://www.linkedin.com/in/marcos-vin%C3%ADcius-3923a019b/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/></a>
+<a href="mailto:marcosvassis12@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=00E5FF"/></a>
+<img src="https://komarev.com/ghpvc/?username=Marcosassis77&label=VISITAS&color=00E5FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-# 🧠 Sobre Mim
+## 👋 Sobre mim
 
-<div align="center">
+Sou **Analista Administrativo Sênior** em uma operadora odontológica e estudante de **Análise e Desenvolvimento de Sistemas (UNINTER)** e do **MBA em Inteligência Artificial e Data Analysis**. Também sou formado em **Gestão de Recursos Humanos**.
 
-### 👋 Olá, eu sou o Marcos!
+Meu diferencial é conhecer o negócio por dentro. Trabalho com faturamento, financeiro, cadastro e arquivos regulatórios da ANS (SIB, RPC, TISS), e uso programação para **automatizar processos, organizar dados e criar ferramentas que resolvem problemas do dia a dia**.
 
-</div>
-
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e estou no início da minha jornada na programação.
-
-Comecei meus estudos recentemente e atualmente estou construindo minha base em desenvolvimento web, com foco em:
-
-<div align="center">
-
-🌐 **HTML**    🎨 **CSS**    ⚡ **JavaScript**
-
-</div>
-
-Também estou aprendendo **lógica de programação, Git, GitHub e boas práticas de desenvolvimento**.
-
-Meu objetivo é evoluir gradualmente até me tornar um **desenvolvedor Front-End**, construindo projetos reais e melhorando continuamente minhas habilidades.
-
-> `01% better every day.`
+- 🎯 Buscando **estágio em desenvolvimento de sistemas ou análise de dados**
+- 📍 Resende, RJ
+- 🚀 Vários projetos em andamento: sistemas web, painéis de dados e aplicativos desktop
 
 ---
 
-# ⚡ Tech Stack
-
-<div align="center">
-
-### 🟢 Atualmente estudando
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-
-<br><br>
-
-### 🔵 Próximos passos
-
-<img src="https://skillicons.dev/icons?i=git,github,react,typescript&theme=dark"/>
-
-</div>
-
----
-
-# 🛠️ Ferramentas
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma&theme=dark"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC"/>
-
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032"/>
-
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-
-<img src="https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E"/>
-
-</div>
-
----
-
-# 🚀 Projetos
-
-<div align="center">
+## 🚀 Projetos em destaque
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
-<h3>🤖 PRIMEIRO-CHATBOT</h3>
+### 💰 [Controle de Comissões](https://github.com/Marcosassis77/uniodonto-comissoes)
+Sistema para calcular e acompanhar comissões, criado a partir de uma necessidade real do trabalho. Banco SQLite, importação e exportação de planilhas e testes.
 
-<p>
-Meu primeiro projeto relacionado a chatbot e programação em Python.
-</p>
-
-<a href="https://github.com/Marcosassis77/PRIMEIRO-CHATBOT">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+`Python` `Streamlit` `pandas` `SQLite` `openpyxl`
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🌐 FDS.UNINTER</h3>
+### 📊 [Gestão para Escritório Contábil](https://github.com/Marcosassis77/Gomes-Duarte-Assessoria-e-Contabilidade)
+Plataforma com cadastro de clientes, fluxo de receitas e despesas, controle de obrigações contábeis e painéis interativos.
 
-<p>
-Projeto desenvolvido durante minha formação, relacionado aos estudos de desenvolvimento web.
-</p>
-
-<a href="https://github.com/Marcosassis77/FDS.UNINTER">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+`Python` `Streamlit` `pandas` `Plotly` `SQL`
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### 🤖 [Chatbot com IA](https://github.com/Marcosassis77/PRIMEIRO-CHATBOT)
+Chatbot com interface web e integração à API do Google Gemini.
+
+`Python` `Streamlit` `IA generativa`
+
+</td>
+<td width="50%" valign="top">
+
+### 📝 Briefing Digital (NEXUS DEV)
+Formulário em etapas para captar projetos de clientes, com assinatura digital e geração de PDF.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ Aplicativos desktop para Windows
+Instaladores de sistemas próprios, como o [PsyForma](https://github.com/Marcosassis77/psyforma-releases) e o jogo [Kinetic Zero](https://github.com/Marcosassis77/KineticZero-Releases), em beta.
+
+`Windows` `Desktop`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [Projetos web da faculdade](https://github.com/Marcosassis77/FDS.UNINTER)
+Sites e formulários desenvolvidos durante a graduação em ADS.
+
+`HTML` `CSS`
+
+</td>
 </tr>
 </table>
 
-</div>
-
 ---
 
-# 🖥️ Current Mission
-
-```text
-╔══════════════════════════════════════════════════════════╗
-║                  CURRENT OBJECTIVES                      ║
-╠══════════════════════════════════════════════════════════╣
-║                                                          ║
-║  [████████████████░░░░░░░░░░░░] HTML                   ║
-║  [██████████████░░░░░░░░░░░░░░] CSS                    ║
-║  [██████████░░░░░░░░░░░░░░░░░░] JavaScript             ║
-║  [███████░░░░░░░░░░░░░░░░░░░░] Git & GitHub           ║
-║  [███░░░░░░░░░░░░░░░░░░░░░░░░] React                  ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
-
-> MISSION: Become a Front-End Developer
-> MODE: LEARNING
-> NEXT TARGET: BUILD
-> FINAL OBJECTIVE: CREATE
-```
-
----
-
-# 🎯 Development Roadmap
+## ⚡ Tecnologias
 
 <div align="center">
 
-```text
-              ┌───────────────────┐
-              │     HTML + CSS    │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │    JavaScript     │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │    Git / GitHub   │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │       React       │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │   FRONT-END DEV   │
-              └───────────────────┘
-```
+<img src="https://skillicons.dev/icons?i=python,html,css,js,sqlite,git,github,vscode&theme=dark"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B"/>
+<img src="https://img.shields.io/badge/pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/Excel%20avan%C3%A7ado-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=21A366"/>
+<img src="https://img.shields.io/badge/Gemini%20API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75FF"/>
 
 </div>
 
 ---
 
-# 📊 GitHub Analytics
+## 📈 Atividade
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Marcosassis77&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Marcosassis77&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcosassis77&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcosassis77&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Marcosassis77&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Activity Graph
-
-<div align="center">
-  <a href="https://github.com/ashutosh0071/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.k33g.workers.dev/graph?username=Marcosassis77&theme=react-dark&bg_color=0d1117&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true" width="95%"/>
-  </a>
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophies.vercel.app/?username=Marcosassis77&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1"/>
-</div>
-
----
-
-# 🐍 Contribution System
-
-<div align="center">
+<br><br>
 
 <img src="https://raw.githubusercontent.com/Marcosassis77/Marcosassis77/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 
@@ -243,67 +120,10 @@ Projeto desenvolvido durante minha formação, relacionado aos estudos de desenv
 
 ---
 
-# 🧩 Learning Protocol
-
-```javascript
-const developer = {
-    name: "Marcos Vinícius",
-    education: "ADS",
-    role: "Developer in Progress",
-
-    currentlyLearning: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Logic Programming",
-        "Git & GitHub"
-    ],
-
-    goal: "Front-End Development",
-
-    mindset: [
-        "Learn",
-        "Practice",
-        "Build",
-        "Improve",
-        "Repeat"
-    ]
-};
-
-console.log("System initialized...");
-console.log("Future Front-End Developer detected.");
-```
-
----
-
-# 🌐 Connect With Me
-
 <div align="center">
 
-<a href="https://github.com/Marcosassis77">
+**Vamos conversar?** Estou aberto a oportunidades de estágio e projetos.
 
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-
-</a>
-
-<a href="https://www.linkedin.com/">
-
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
-
-</a>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00E5FF,50:0D1117,100:050505&section=footer"/>
-
-### `> SYSTEM SHUTDOWN`
-
-**The future is built one line at a time.**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:00E5FF,50:0D1117,100:050505&section=footer"/>
 
 </div>
